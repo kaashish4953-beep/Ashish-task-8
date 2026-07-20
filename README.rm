@@ -1,0 +1,26 @@
+# Laundry Service Website
+
+## Project Name
+Laundry Service Landing Page
+
+## Description
+This is a simple responsive laundry service website made using HTML and CSS. It has a navigation bar, hero section and a mobile menu. The mobile menu works without JavaScript by using CSS.
+
+## Features
+- Responsive layout
+- Navigation bar
+- Hero section
+- Mobile hamburger menu
+- CSS only menu
+- Clean and simple design
+
+## Technologies Used
+- HTML
+- CSS
+
+## How to Run
+1. Download the project.
+2. Open the project folder.
+3. Open `index.html` in a browser or use Live Server in VS Code.
+
+## Folder Structure
